@@ -1,0 +1,32 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "results/second_tone_admission/20261128T174633Z_b1a16460/background_hashes.json": "b720a54d591b5044d51261d988085baff94c395a26f407bbe9f307551e760d38",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/background_weights.npz": "5c95296a0ffc8aeed7f7e497acee65449ecb1a48946c11052abe1eb93b83f26c",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/calibration.json.gz": "d940ae6f94356e519e07a0cafe16347ae96b5f3eb6edcb067642a437276a2d47",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/driver.py": "3dbd2152582ce85efc23ef9cb49f09aed31537700d302e1a12dfc3dffbdf6319",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/evaluation_decisions.csv": "fd0d6dd14d4eb8e731386f6d501330ac82db14dcbce01c64a881ba6b4b897c07",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/factor_results.csv": "5609e4ec1fb0f9d0443fe708ba22af0cd9aeaf319931f0f944930a73c83d2bea",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/fitter_dependency.py": "da325964f18f60ad894416393c7e54f67374b9f102fc83935cfe735c9ceb69eb",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/fixtures.json": "9ced0fe2be2934b7339e53c5cd2a659596579ac5cadaf19c3047a213f6b0cb63",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/frozen_threshold.json": "d0bf18ae00f5dc6753e1f34658a57e8d6d167ab6b1d8a3261ddffec56cc72d9d",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/full_stratum_results.csv": "a033af0659d3c18d53010fb85685486ff6bfc24266bd90e59e87acc964a7b75c",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/generator_dependency.py": "583329851153aac521742c72c36f31856b45e97063e297642e675ad0d3b6e026",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/manifest.json": "6c8f9a70ffc5e4211eb8f28e36e99125658ada7320e7dfcb4819d61b2849bb34",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/post_run_interpretation.md": "7dec7a48dba7bbbfd5867299832975a14d0d120c6ac74e8f7a353e45199b7abb",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/production_source_snapshot.zip": "45193b731fe90bb119788094f8812ecbf86b7035b3289b95291064c747bdcc3c",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/protocol.md": "5c7ec1ea29fc41735b347d106fe8483f5b5890edf0477be9882c13df93aae91c",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/README.md": "341fd121f277614f11c9e3a1878b8de3228170af15f748d08068de84018dde9b",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/records.json.gz": "725f1ddc31671229f42fa2af677118a17288b2e0eaa2d78a4cee1650157f70c0",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/records.jsonl": "6623efcb9122e5ddc5ffb1bddd8a8b71d021526247305a5e601c5e1738dd6ac4",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/report.md": "2cb52f6f30e1f9c943bf0374679279ef529bf499bcc8ea107b1b31b1f14c4ab2",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/reporter_initial_syntax_error.py.txt": "00b7e5fd4345b17194da9600f64559e42e8431270a4efd5b2c0c4ba79dabdb0b",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/report_second_tone_admission.py": "40e8b616034a5963e88c80eadd21a8bc34123cfe9a6e2eddd048988316620762",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/second_tone_controls.png": "1bf6d7e25dc6d2f412a0c59421ceb7f5b392a64754142836098187ba162ad413",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/second_tone_pair_results.png": "2e6bbf57e9522de2c533f454c9bc291724e20740f38387f088d9bcfbbed901d7",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/source_sha256.json": "de8941c96a96760eaddf8aa3bbdac6ccbb8e5d9423d461d185238fd0d09481e6",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/summary.json": "39ac00f32663e875c49c92cd655d33b2a6753ac21b6df24d75107479f4783bd6",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/verification.json": "fbc419dc45c71ebd531091439fb961eaa3e7bdd4cfa772510f2a7e4df2bfaf5f",
+    "results/second_tone_admission/20261128T174633Z_b1a16460/verify_second_tone_admission.py": "bc753df645d1c312ecb851f693dc1cd4053fad63b0629edd1aab61515cafb607"
+  }
+}

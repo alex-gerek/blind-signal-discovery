@@ -71,3 +71,17 @@ experiments/visualize_temporal_spectrum_comparisons.py -text
 experiments/run_waveform_model_smoke.py -text
 experiments/verify_waveform_model_smoke.py -text
 experiments/report_waveform_model_smoke.py -text
+
+results/second_tone_admission/** -text
+results/second_tone_calibration_replication/** -text
+experiments/run_second_tone_admission.py -text
+experiments/verify_second_tone_admission.py -text
+experiments/report_second_tone_admission.py -text
+experiments/run_second_tone_calibration_replication.py -text
+experiments/verify_second_tone_calibration_replication.py -text
+experiments/report_second_tone_calibration_replication.py -text
+docs/SECOND_TONE_ADMISSION_FINDINGS_2026-11-28.md -text
+docs/SECOND_TONE_CALIBRATION_REPLICATION_FINDINGS_2026-11-28.md -text
+docs/second_tone_admission_protocol_2026-11-28.md -text
+docs/second_tone_calibration_replication_protocol_2026-11-28.md -text
+docs/RESEARCH_TEAM_CHECKPOINT_2026-11-28.md -text

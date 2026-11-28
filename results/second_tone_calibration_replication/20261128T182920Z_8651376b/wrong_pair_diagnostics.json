@@ -1,0 +1,146 @@
+[
+  {
+    "id": "evaluation_two_013",
+    "true_frequencies": [
+      98.0,
+      99.0
+    ],
+    "fitted_frequencies": [
+      98.46264584033452,
+      98.46272941918858
+    ],
+    "absolute_errors_hz": [
+      0.46264584033451683,
+      0.5372705808114233
+    ],
+    "gain": 23.237721169162796,
+    "selected_condition": 14590.43053391312,
+    "fitted_term_amplitudes": [
+      5390.060956243776,
+      5389.7144121003885
+    ],
+    "generation_parameters": {
+      "onset": 1.25,
+      "snr": 18.0,
+      "gap": 1.0,
+      "ratio": 0.5,
+      "phase": 0.0,
+      "offset": 0.0
+    },
+    "outcomes": {
+      "R1": "wrong_pair",
+      "R2": "wrong_pair",
+      "R3": "wrong_pair",
+      "T0": "wrong_pair"
+    },
+    "scope": "Properties of fitted mathematical terms,not recovered physical source waveforms."
+  },
+  {
+    "id": "evaluation_two_020",
+    "true_frequencies": [
+      160.0,
+      161.0
+    ],
+    "fitted_frequencies": [
+      159.5719398175338,
+      160.49081194850848
+    ],
+    "absolute_errors_hz": [
+      0.42806018246619715,
+      0.5091880514915204
+    ],
+    "gain": 12.727829005977355,
+    "selected_condition": 1.2230097251501761,
+    "fitted_term_amplitudes": [
+      0.37603923773414566,
+      0.662762997572435
+    ],
+    "generation_parameters": {
+      "onset": 1.25,
+      "snr": 18.0,
+      "gap": 1.0,
+      "ratio": 0.5,
+      "phase": 3.141592653589793,
+      "offset": 0.0
+    },
+    "outcomes": {
+      "R1": "wrong_pair",
+      "R2": "no_claim",
+      "R3": "wrong_pair",
+      "T0": "no_claim"
+    },
+    "scope": "Properties of fitted mathematical terms,not recovered physical source waveforms."
+  },
+  {
+    "id": "evaluation_two_024",
+    "true_frequencies": [
+      170.0,
+      171.0
+    ],
+    "fitted_frequencies": [
+      169.90415293244965,
+      171.517827673484
+    ],
+    "absolute_errors_hz": [
+      0.095847067550352,
+      0.5178276734839926
+    ],
+    "gain": 12.679016826392171,
+    "selected_condition": 1.2435364914974902,
+    "fitted_term_amplitudes": [
+      0.7017732340721837,
+      0.20470742926395877
+    ],
+    "generation_parameters": {
+      "onset": 1.25,
+      "snr": 18.0,
+      "gap": 1.0,
+      "ratio": 0.25,
+      "phase": 0.0,
+      "offset": 0.0
+    },
+    "outcomes": {
+      "R1": "wrong_pair",
+      "R2": "no_claim",
+      "R3": "wrong_pair",
+      "T0": "no_claim"
+    },
+    "scope": "Properties of fitted mathematical terms,not recovered physical source waveforms."
+  },
+  {
+    "id": "evaluation_two_107",
+    "true_frequencies": [
+      104.5,
+      108.5
+    ],
+    "fitted_frequencies": [
+      104.54968318728233,
+      355.06368854292975
+    ],
+    "absolute_errors_hz": [
+      0.04968318728232646,
+      246.56368854292975
+    ],
+    "gain": 11.283757838234578,
+    "selected_condition": 1.8538291769229378,
+    "fitted_term_amplitudes": [
+      0.8090884760897568,
+      0.13124821559893385
+    ],
+    "generation_parameters": {
+      "onset": 1.25,
+      "snr": 18.0,
+      "gap": 4.0,
+      "ratio": 0.25,
+      "phase": 3.141592653589793,
+      "offset": 0.5
+    },
+    "outcomes": {
+      "R1": "wrong_pair",
+      "R2": "no_claim",
+      "R3": "no_claim",
+      "T0": "no_claim"
+    },
+    "scope": "Properties of fitted mathematical terms,not recovered physical source waveforms."
+  }
+]

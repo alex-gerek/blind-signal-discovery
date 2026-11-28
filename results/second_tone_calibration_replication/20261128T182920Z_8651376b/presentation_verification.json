@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "figures_visually_inspected": [
+    "calibration_thresholds_and_recovery.png",
+    "shared_control_false_claims.png"
+  ],
+  "first_renders_preserved": true,
+  "presentation_changes": "More cutoff-panel headroom and two-column outcome legend;no result or method change.",
+  "implementation_error_log": "report_writer_error.txt",
+  "scope": "Visual presentation only."
+}

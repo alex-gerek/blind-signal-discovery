@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-11-28T18:38:28.732471+00:00",
+  "thresholds": {
+    "R1": 11.271454912219724,
+    "R2": 12.830058225350967,
+    "R3": 12.347512096817809,
+    "T0": 12.920855216930931
+  },
+  "class_thresholds": {
+    "R1": {
+      "noise": 9.927774077165395,
+      "one": 11.271454912219724
+    },
+    "R2": {
+      "noise": 9.567512207926029,
+      "one": 12.830058225350967
+    },
+    "R3": {
+      "noise": 8.840839632693815,
+      "one": 12.347512096817809
+    }
+  },
+  "alpha": 0.01,
+  "n_per_class_per_repeat": 99,
+  "strict_comparison": "available AND S>T",
+  "calibration_sha256": "f358527d7d34255d39054b98e58fb189402b77a98a2da1fcaa0a47e7f6c00721",
+  "protocol_sha256": "e9f1cc8a16f1cd6d973db2babbea4ba045e080beb9682fbc7ae73019b0ef53a8",
+  "fitter_sha256": "da325964f18f60ad894416393c7e54f67374b9f102fc83935cfe735c9ceb69eb",
+  "weights_sha256": "5c95296a0ffc8aeed7f7e497acee65449ecb1a48946c11052abe1eb93b83f26c",
+  "evaluation_records_generated_at_freeze": 0
+}

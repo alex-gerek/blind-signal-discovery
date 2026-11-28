@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-11-28T17:51:26.840311+00:00",
+  "alpha": 0.01,
+  "n_per_class": 99,
+  "rank_k": 99,
+  "class_thresholds": {
+    "noise": 8.586171516955346,
+    "one": 12.920855216930931
+  },
+  "T": 12.920855216930931,
+  "comparison": "available AND S>T (strict)",
+  "calibration_sha256": "d940ae6f94356e519e07a0cafe16347ae96b5f3eb6edcb067642a437276a2d47",
+  "protocol_sha256": "5c7ec1ea29fc41735b347d106fe8483f5b5890edf0477be9882c13df93aae91c",
+  "fitter_sha256": "da325964f18f60ad894416393c7e54f67374b9f102fc83935cfe735c9ceb69eb",
+  "generator_sha256": "583329851153aac521742c72c36f31856b45e97063e297642e675ad0d3b6e026",
+  "weights_sha256": "5c95296a0ffc8aeed7f7e497acee65449ecb1a48946c11052abe1eb93b83f26c",
+  "evaluation_records_generated_at_freeze": 0
+}

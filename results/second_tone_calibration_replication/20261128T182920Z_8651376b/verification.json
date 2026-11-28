@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "new_records_regenerated": 862,
+  "unique_and_disjoint_inputs": 862,
+  "prior_input_hashes_checked": 758,
+  "independent_PSD_records": 284,
+  "selected_model_objective_checks": 1724,
+  "max_relative_normal_equation_residual": 2.1145276941859174e-10,
+  "optimizer_start_records_retained": 15385,
+  "thresholds_and_split_chronology_checked": true,
+  "paired_decision_checks": 1072,
+  "nested_threshold_decision_sets": true,
+  "preflight_old_inputs": 2,
+  "controls": {
+    "R1": {
+      "noise": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      },
+      "one": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      }
+    },
+    "R2": {
+      "noise": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      },
+      "one": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      }
+    },
+    "R3": {
+      "noise": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      },
+      "one": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      }
+    },
+    "T0": {
+      "noise": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      },
+      "one": {
+        "false": 0,
+        "available": 80,
+        "total": 80,
+        "unavailable": 0,
+        "exact95_CI_available": [
+          0.0,
+          0.045064035067692285
+        ],
+        "worst_case_false_including_unavailable": 0
+      }
+    }
+  },
+  "predecessor_hash_checks": {
+    "results/second_tone_admission/20261128T174554Z_268b1ea1/artifact_sha256.json": 9,
+    "results/second_tone_admission/20261128T174615Z_c392a32a/artifact_sha256.json": 9,
+    "results/second_tone_admission/20261128T174633Z_b1a16460/artifact_sha256.json": 27,
+    "results/waveform_model_smoke/20261128T153849Z_f9604231/artifact_sha256.json": 26,
+    "results/temporal_peak_persistence/20261128T135237Z_633a21cf/artifact_sha256.json": 21,
+    "results/temporal_spectrum_comparisons/20261128T141633Z_2ac2c0f8/artifact_sha256.json": 22
+  },
+  "production_sources_unchanged": 19,
+  "scope": "Numerical/provenance/decision verification only;not global optimization,scientific validity,PSD uncertainty or population risk certification. Shared evaluation not independent across thresholds."
+}

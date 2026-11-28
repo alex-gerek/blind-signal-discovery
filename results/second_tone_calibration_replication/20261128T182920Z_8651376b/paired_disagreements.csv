@@ -1,0 +1,13 @@
+id,kind,score,fitted_frequencies,true_f1,true_f2,available,T0_claim,T0_outcome,R1_claim,R1_outcome,R2_claim,R2_outcome,R3_claim,R3_outcome
+evaluation_two_014,two,11.795641650108792,"[106.44949318656143, 107.37299429719967]",106.5,107.5,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_020,two,12.727829005977355,"[159.5719398175338, 160.49081194850848]",160.0,161.0,True,False,no_claim,True,wrong_pair,False,no_claim,True,wrong_pair
+evaluation_two_024,two,12.679016826392171,"[169.90415293244965, 171.517827673484]",170.0,171.0,True,False,no_claim,True,wrong_pair,False,no_claim,True,wrong_pair
+evaluation_two_032,two,11.95255603170608,"[135.98028461819436, 137.08807022776705]",136.0,137.0,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_061,two,11.820703026662159,"[93.99249929151263, 95.99227020493579]",94.0,96.0,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_062,two,12.607899459815144,"[110.47591035758211, 112.68673674791938]",110.5,112.5,True,False,no_claim,True,correct_pair,False,no_claim,True,correct_pair
+evaluation_two_063,two,11.381047516142644,"[178.5679432913433, 180.45261667764854]",178.5,180.5,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_064,two,11.44396493075783,"[165.98394112503414, 168.0183583508098]",166.0,168.0,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_067,two,12.625967885738191,"[148.5541785815245, 150.51799893012304]",148.5,150.5,True,False,no_claim,True,correct_pair,False,no_claim,True,correct_pair
+evaluation_two_071,two,11.380110854511713,"[120.47810562706788, 122.63248831739249]",120.5,122.5,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_102,two,12.251408005544363,"[112.51120525979013, 116.52494863894806]",112.5,116.5,True,False,no_claim,True,correct_pair,False,no_claim,False,no_claim
+evaluation_two_107,two,11.283757838234578,"[104.54968318728233, 355.06368854292975]",104.5,108.5,True,False,no_claim,True,wrong_pair,False,no_claim,False,no_claim

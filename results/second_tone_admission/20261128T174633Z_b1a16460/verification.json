@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "records_regenerated": 466,
+  "unique_inputs": 466,
+  "background_records": 284,
+  "model_objectives_and_normal_equations": 932,
+  "optimizer_start_records_retained": 8329,
+  "max_relative_normal_equation_residual": 5.042302753682183e-14,
+  "counts": {
+    "calibration_noise": 99,
+    "calibration_one": 99,
+    "evaluation_noise": 80,
+    "evaluation_one": 80,
+    "evaluation_two": 108
+  },
+  "split_and_threshold_order_verified": true,
+  "controls": {
+    "noise": {
+      "false": 0,
+      "available": 80,
+      "total": 80,
+      "unavailable": 0,
+      "false_rate_available": 0.0,
+      "exact95_CI_available": [
+        0.0,
+        0.045064035067692285
+      ],
+      "worst_case_false_including_unavailable": 0
+    },
+    "one": {
+      "false": 1,
+      "available": 80,
+      "total": 80,
+      "unavailable": 0,
+      "false_rate_available": 0.0125,
+      "exact95_CI_available": [
+        0.00031642252763270626,
+        0.0676877844639224
+      ],
+      "worst_case_false_including_unavailable": 1
+    }
+  },
+  "predecessor_hash_checks": {
+    "results\\temporal_peak_persistence\\20261128T135237Z_633a21cf\\artifact_sha256.json": 21,
+    "results\\temporal_spectrum_comparisons\\20261128T141633Z_2ac2c0f8\\artifact_sha256.json": 22,
+    "results\\waveform_model_smoke\\20261128T153849Z_f9604231\\artifact_sha256.json": 26
+  },
+  "production_sources_unchanged": 19,
+  "scope": "Numerical/provenance/decision checks;not global optimum or scientific validity,real-data validity or independently replicated calibration risk."
+}

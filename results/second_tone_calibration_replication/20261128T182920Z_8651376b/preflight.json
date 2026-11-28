@@ -1,0 +1,824 @@
+[
+  {
+    "partition": "preflight",
+    "id": "b09_noise_0_0_1",
+    "smoke_path": "D:\\blind-signal-discovery\\results\\waveform_model_smoke\\20261128T153849Z_f9604231\\b09_noise_0_0_1.npz",
+    "generated_utc": "2026-11-28T18:29:25.030769+00:00",
+    "worker_pid": 37336,
+    "input_hash": "821c92c947cfd0431ee4bab484a74572b29baa518af8361a475937599a5d1f0f",
+    "truth_metadata": null,
+    "started_utc": "2026-11-28T18:29:25.036344+00:00",
+    "fit": {
+      "Q0": 1997.9002494156155,
+      "Q1": 1991.5755790839953,
+      "Q2": 1985.6453152541135,
+      "gain_Q1_minus_Q2": 5.930263829881824,
+      "M1_frequencies": [
+        404.9782750516998
+      ],
+      "M2_frequencies": [
+        404.9272941881799,
+        411.5292343921869
+      ],
+      "M1_coefficients_cos_sin": [
+        0.06560668873625308,
+        0.0652300721790689
+      ],
+      "M2_coefficients_cos_sin": [
+        0.09005396981153693,
+        0.018897358455395946,
+        0.08952840147118676,
+        -0.0022441311187752777
+      ],
+      "M1_offset": -1.2164067322850691e-09,
+      "M2_offset": -4.055644400174918e-09,
+      "M1_condition": 1.00000107201592,
+      "M2_condition": 1.0046953307759625,
+      "unreliable_condition": false,
+      "nested_loss_check": true,
+      "selected_success": true,
+      "M1_candidates": [
+        {
+          "f": 20.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 405.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 450.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 404.9782750516998,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 411.4793384295394,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 449.95142613117184,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 8
+          }
+        },
+        {
+          "f": 121.79218838095879,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 389.16414223518814,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        }
+      ],
+      "starts": [
+        {
+          "initial": [
+            404.9782750516998,
+            411.5
+          ],
+          "frequencies": [
+            404.9272941881799,
+            411.5292343921869
+          ],
+          "Q": 1985.6453152541135,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 7,
+          "condition": 1.0046953307759625,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            404.9782750516998,
+            450.0
+          ],
+          "frequencies": [
+            404.97815040977525,
+            449.95179490129175
+          ],
+          "Q": 1985.6931449712101,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.0436887810513418,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            122.0,
+            404.9782750516998
+          ],
+          "frequencies": [
+            121.79220166315795,
+            404.97827789831746
+          ],
+          "Q": 1985.6587719740892,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 4,
+          "condition": 1.8336624412152174,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            389.0,
+            404.9782750516998
+          ],
+          "frequencies": [
+            389.17444377172654,
+            404.97163804567697
+          ],
+          "Q": 1986.2468095684403,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 10,
+          "condition": 1.0250076818882787,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            306.5,
+            404.9782750516998
+          ],
+          "frequencies": [
+            306.48710418882166,
+            404.97827070623435
+          ],
+          "Q": 1987.0367518640442,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 4,
+          "condition": 1.1470122048745863,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            89.0,
+            404.9782750516998
+          ],
+          "frequencies": [
+            89.08515845330588,
+            404.97827735744545
+          ],
+          "Q": 1987.0515716646755,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 10,
+          "condition": 2.1019556543756512,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            404.8532750516998,
+            405.1032750516998
+          ],
+          "frequencies": [
+            403.6042204552714,
+            405.043779966081
+          ],
+          "Q": 1989.0759141902536,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.2216267570257249,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            404.7282750516998,
+            405.2282750516998
+          ],
+          "frequencies": [
+            403.6045572870986,
+            405.0438595099385
+          ],
+          "Q": 1989.0759141260392,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 11,
+          "condition": 1.2215406953212586,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            404.4782750516998,
+            405.4782750516998
+          ],
+          "frequencies": [
+            403.6045122426977,
+            405.0438918510904
+          ],
+          "Q": 1989.075914053673,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 11,
+          "condition": 1.2215665162646472,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            403.9782750516998,
+            405.9782750516998
+          ],
+          "frequencies": [
+            404.91766815525574,
+            406.7448087393067
+          ],
+          "Q": 1989.6854354449026,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 16,
+          "condition": 1.185945008358404,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            402.9782750516998,
+            406.9782750516998
+          ],
+          "frequencies": [
+            404.91705258261476,
+            406.74509122170366
+          ],
+          "Q": 1989.6854352476269,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 23,
+          "condition": 1.1855676617138313,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            400.9782750516998,
+            408.9782750516998
+          ],
+          "frequencies": [
+            400.6481322613604,
+            409.3320715322896
+          ],
+          "Q": 1992.8496500011793,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 18,
+          "condition": 1.0178166562507611,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            396.9782750516998,
+            412.9782750516998
+          ],
+          "frequencies": [
+            396.7919309638516,
+            413.0840292835795
+          ],
+          "Q": 1994.5733628091766,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 10,
+          "condition": 1.007677541683189,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            388.9782750516998,
+            420.9782750516998
+          ],
+          "frequencies": [
+            389.1639775687374,
+            420.44361455244723
+          ],
+          "Q": 1990.3937584921177,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 10,
+          "condition": 1.0361372458061413,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            372.9782750516998,
+            436.9782750516998
+          ],
+          "frequencies": [
+            373.184925030794,
+            437.63633291388174
+          ],
+          "Q": 1994.9619549417412,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 21,
+          "condition": 1.062664182144938,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            405.0,
+            411.5
+          ],
+          "frequencies": [
+            404.92730842987595,
+            411.5292394976272
+          ],
+          "Q": 1985.6453152639851,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 7,
+          "condition": 1.0046961744409502,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            405.0,
+            450.0
+          ],
+          "frequencies": [
+            404.9781505365459,
+            449.9517948886315
+          ],
+          "Q": 1985.6931449711806,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.0436887809207678,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            411.5,
+            450.0
+          ],
+          "frequencies": [
+            411.4791404655561,
+            449.9518492987271
+          ],
+          "Q": 1985.9874056974563,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.0407111288056974,
+          "at_band_boundary": false
+        }
+      ],
+      "M1_seconds": 0.2533174999989569,
+      "M2_seconds": 1.4659623999978066,
+      "fit_calls": 699,
+      "tone_count_decision": null
+    },
+    "available": true,
+    "finished_utc": "2026-11-28T18:29:26.755753+00:00"
+  },
+  {
+    "partition": "preflight",
+    "id": "b00_two_0_0_1",
+    "smoke_path": "D:\\blind-signal-discovery\\results\\waveform_model_smoke\\20261128T153849Z_f9604231\\b00_two_0_0_1.npz",
+    "generated_utc": "2026-11-28T18:29:25.029539+00:00",
+    "worker_pid": 36556,
+    "input_hash": "9d46fd156394d35e8d985d02f46ceb12e89b3ce122b352103aee38ed5e0c2a1a",
+    "truth_metadata": null,
+    "started_utc": "2026-11-28T18:29:25.058829+00:00",
+    "fit": {
+      "Q0": 2181.1973786843273,
+      "Q1": 2119.714831183737,
+      "Q2": 2063.123751987495,
+      "gain_Q1_minus_Q2": 56.591079196241935,
+      "M1_frequencies": [
+        90.17197118003405
+      ],
+      "M2_frequencies": [
+        87.95071758204644,
+        90.01314430906575
+      ],
+      "M1_coefficients_cos_sin": [
+        -0.2999068137049238,
+        0.5277552716362754
+      ],
+      "M2_coefficients_cos_sin": [
+        -0.5624778377940404,
+        0.23326989610344195,
+        0.5828666318173709,
+        0.22929986536059138
+      ],
+      "M1_offset": 5.9105999272029974e-08,
+      "M2_offset": 6.349416007550568e-08,
+      "M1_condition": 1.000001184585928,
+      "M2_condition": 1.07339875501209,
+      "unreliable_condition": false,
+      "nested_loss_check": true,
+      "selected_success": true,
+      "M1_candidates": [
+        {
+          "f": 20.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 90.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 450.0,
+          "origin": "grid",
+          "optimizer": null
+        },
+        {
+          "f": 90.17197118003405,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 87.7737903689535,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 8
+          }
+        },
+        {
+          "f": 91.66390197485033,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 51.64544614641375,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        },
+        {
+          "f": 386.13589765407966,
+          "origin": "refined",
+          "optimizer": {
+            "success": true,
+            "nfev": 9
+          }
+        }
+      ],
+      "starts": [
+        {
+          "initial": [
+            88.0,
+            90.17197118003405
+          ],
+          "frequencies": [
+            87.95071810390219,
+            90.01314432455175
+          ],
+          "Q": 2063.1237519875763,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 5,
+          "condition": 1.0733990103536724,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            51.5,
+            90.17197118003405
+          ],
+          "frequencies": [
+            51.644767545461555,
+            90.1720233178085
+          ],
+          "Q": 2111.7920861862476,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.318721424745026,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            90.17197118003405,
+            386.0
+          ],
+          "frequencies": [
+            90.17197105232461,
+            386.13516348384326
+          ],
+          "Q": 2113.0719971940925,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 22,
+          "condition": 2.044641629599685,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            69.0,
+            90.17197118003405
+          ],
+          "frequencies": [
+            69.04671635237165,
+            90.17272883562782
+          ],
+          "Q": 2113.507626626041,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 5,
+          "condition": 1.1462827647732123,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            90.17197118003405,
+            255.5
+          ],
+          "frequencies": [
+            90.17197160619763,
+            255.42566985085477
+          ],
+          "Q": 2113.5792149223307,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 8,
+          "condition": 1.649497859257255,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            90.17197118003405,
+            118.0
+          ],
+          "frequencies": [
+            90.17190887995648,
+            118.09411733713642
+          ],
+          "Q": 2114.1081117259237,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 8,
+          "condition": 1.1414398792070088,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            90.04697118003405,
+            90.29697118003405
+          ],
+          "frequencies": [
+            89.92954189740982,
+            89.9302730017097
+          ],
+          "Q": 2117.2469546038906,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 20,
+          "condition": 1665.5842182156387,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            89.92197118003405,
+            90.42197118003405
+          ],
+          "frequencies": [
+            89.92956735565022,
+            89.92990584097228
+          ],
+          "Q": 2117.2469542983117,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 15,
+          "condition": 3597.5450744718305,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            89.67197118003405,
+            90.67197118003405
+          ],
+          "frequencies": [
+            89.92971361358273,
+            89.93005807146244
+          ],
+          "Q": 2117.2469539052395,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 18,
+          "condition": 3535.1663232700507,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            89.17197118003405,
+            91.17197118003405
+          ],
+          "frequencies": [
+            90.16993715066019,
+            91.7208561673522
+          ],
+          "Q": 2116.1495062341055,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 11,
+          "condition": 1.2439686222540867,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            88.17197118003405,
+            92.17197118003405
+          ],
+          "frequencies": [
+            87.76841956309431,
+            91.69935447801363
+          ],
+          "Q": 2117.115200863213,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 14,
+          "condition": 1.0877399907399494,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            86.17197118003405,
+            94.17197118003405
+          ],
+          "frequencies": [
+            86.27118093898554,
+            93.81476850579448
+          ],
+          "Q": 2174.603903074382,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 16,
+          "condition": 1.0439921612727947,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            82.17197118003405,
+            98.17197118003405
+          ],
+          "frequencies": [
+            82.93709866654818,
+            98.33169402385421
+          ],
+          "Q": 2174.942558317062,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 17,
+          "condition": 1.0875497719317868,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            74.17197118003405,
+            106.17197118003405
+          ],
+          "frequencies": [
+            75.49596724540945,
+            105.52304412158139
+          ],
+          "Q": 2171.0715709372835,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 19,
+          "condition": 1.1724205005969586,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            58.17197118003405,
+            122.17197118003405
+          ],
+          "frequencies": [
+            58.160211332769904,
+            121.75234157553633
+          ],
+          "Q": 2176.5800621528233,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 11,
+          "condition": 1.4132395995035045,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            88.0,
+            90.0
+          ],
+          "frequencies": [
+            87.95071758204644,
+            90.01314430906575
+          ],
+          "Q": 2063.123751987495,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 5,
+          "condition": 1.07339875501209,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            90.0,
+            91.5
+          ],
+          "frequencies": [
+            90.16993139935398,
+            91.72093828281538
+          ],
+          "Q": 2116.1495058563196,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 9,
+          "condition": 1.2439736266594918,
+          "at_band_boundary": false
+        },
+        {
+          "initial": [
+            88.0,
+            91.5
+          ],
+          "frequencies": [
+            87.76841999636673,
+            91.69934887606644
+          ],
+          "Q": 2117.115200811384,
+          "success": true,
+          "status": 2,
+          "message": "`ftol` termination condition is satisfied.",
+          "nfev": 14,
+          "condition": 1.0877404202185883,
+          "at_band_boundary": false
+        }
+      ],
+      "M1_seconds": 0.24465860000054818,
+      "M2_seconds": 1.5388510000047972,
+      "fit_calls": 747,
+      "tone_count_decision": null
+    },
+    "available": true,
+    "finished_utc": "2026-11-28T18:29:26.842457+00:00"
+  }
+]
