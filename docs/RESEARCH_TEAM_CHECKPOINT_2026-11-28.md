@@ -2,6 +2,12 @@
 
 Status checked at 18:52 UTC. Repository: D:/blind-signal-discovery. The [existing research table](what_is_known.md) now has one row per BSD-01..29, with findings, limitations and report/result links. This is a documentation checkpoint, not a new experiment.
 
+## Publication update - 19:00 UTC
+
+Owner authorized staging,commit and push. Research commit **[31a95de](https://github.com/alex-gerek/blind-signal-discovery/commit/31a95de6f277f57ac0a9986ec2159b03126f931a)** is verified on remote `development/v0.3`. It archives BSD-28/29 protocols,reports,six scripts,all88result-folder files (including four previously ignored PSD copies),the research table and this checkpoint. The publication-status follow-up is documentation only;scientific results and thresholds remain byte-identical.
+
+The pre-publication inventory below is retained as history and is superseded for those research files. After publication,only unrelated test cleanup/helpers/new test and article drafts remain outside these commits. A later documentation confirmation can advance the branch head beyond the pinned research commit. No main merge,release,Zenodo or O3 action.
+
 ## What the evidence supports
 
 - An anomaly, an estimated frequency pair and recovered source waveforms are different claims. BSD nominates unusual structures without exact waveform templates; it does not identify physical causes or separate music stems.
@@ -34,7 +40,7 @@ All cutoffs admit a stable error: true 98/99 Hz becomes 98.46265/98.46273 Hz, wi
 
 Inspected evaluation is now development evidence for follow-up design. No best repeat was selected. The saved 466/862 input regenerations and 932/1,724 model checks verify implementation and provenance, not scientific correctness.
 
-## Saved versus published
+## Pre-publication snapshot at 18:52 UTC (superseded above)
 
 - **Verified on GitHub development:** local HEAD and live `development/v0.3` both `f45537efe6ecf8191fb89bf8f250c45ebc147d48`. BSD-23/24 are in `4f6f3a8`; BSD-25/26/27 in `f45537e`. Smoke inputs (eight NPZ files) and PSD weights are tracked. Older large trace maps remain local despite pushed reports; see [preservation instructions](RESEARCH_CHECKPOINT_2026-11-27.md).
 - **Main differs:** live head `5e19ae4e6fb9ea177738fa4bae8310c11a2633e6` lacks the checked knowledge-map/waveform/admission paths. Development publication does not imply a main merge, deployment, release or Zenodo update.
